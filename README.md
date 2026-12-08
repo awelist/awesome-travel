@@ -207,3 +207,5 @@ Helpful immigration guides for safe and popular travel destinations. Includes vi
 
 Here are various tools, apps, and websites to make your travels easier.
 
+- [IMBA Wallet](https://imbawallet.com/) - Crypto-funded travel eSIMs across 150+ countries, instant virtual Visa/Mastercard cards (Apple Pay & Google Pay), and 20,000+ global gift cards.
+
