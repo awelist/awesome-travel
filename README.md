@@ -207,3 +207,6 @@ Helpful immigration guides for safe and popular travel destinations. Includes vi
 
 Here are various tools, apps, and websites to make your travels easier.
 
+
+
+- **[Visabildio](https://visabildio.de)** – AI-powered biometric passport, national ID, and visa photo editor & free compliance checker (German BMI, Schengen, US DS-160, UK HMPO, 50+ countries, GDPR-compliant).
