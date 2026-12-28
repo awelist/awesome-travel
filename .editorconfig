@@ -11,5 +11,7 @@ insert_final_newline = true
 trim_trailing_whitespace = true
 
 [*.md]
-# Markdown files should preserve trailing whitespace for things like <br>
-trim_trailing_whitespace = false
+trim_trailing_whitespace = false  # Preserve line breaks in Markdown
+
+[*.py]
+indent_size = 4
