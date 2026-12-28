@@ -1,24 +1,17 @@
-# Awesome Travel [![Awesome Travel](https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg)](https://github.com/brandonhimpfen/awesome-travel)
+# Awesome Travel [![Awesome Travel](https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg)](https://github.com/awelist/awesome-travel)
 
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://paypal.me/brandonhimpfen)
+[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) 
+[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) 
+[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) 
+[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
+[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) 
+[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
 Curated awesome lists for travelers, digital nomads, and global explorers – covering destinations, languages, immigration, tools, and more.
 
----
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
-🛠️ Status: Actively maintained  
-🎯 Focus: Solo travel, digital nomadism, global mobility, travel safety, and destination resources.
-
-> **Part of the Awesome Ecosystem:**  
-> • **Awesome Travel** — curated tools, guides & data for travelers and digital nomads  
-> • **[Awesome Lists](https://github.com/brandonhimpfen/awesome-lists)** — discover the best tools & resources  
-> • **[Awesome Learn](https://github.com/brandonhimpfen/awesome-learn)** — learn topics step-by-step with clarity and guidance
-
----
+## Contents
 
 - [Travel Meta Lists](#-travel-meta-lists)
 - [Countries](#-countries)
@@ -32,61 +25,61 @@ Curated awesome lists for travelers, digital nomads, and global explorers – co
 
 These meta-level lists cover broad travel themes and lifestyles like digital nomadism, solo travel, and travel hacking.
 
-- **[Awesome Digital Nomads](https://github.com/brandonhimpfen/awesome-digital-nomads):** A curated list of awesome resources, tools, communities, and tips for digital nomads who want to embrace a location-independent lifestyle.
-- **[Awesome Travel Hacking](https://github.com/brandonhimpfen/awesome-travel-hacking):** A curated list of awesome resources, tools, and strategies for travel hacking, designed to help you save money, earn points and miles, and travel the world for less.
-- **[Awesome Solo Traveler](https://github.com/brandonhimpfen/awesome-solo-traveler):** A curated list of awesome resources, tools, blogs, communities, and platforms for solo travelers.
+- **[Awesome Digital Nomads](https://github.com/awelist/awesome-digital-nomads):** A curated list of awesome resources, tools, communities, and tips for digital nomads who want to embrace a location-independent lifestyle.
+- **[Awesome Travel Hacking](https://github.com/awelist/awesome-travel-hacking):** A curated list of awesome resources, tools, and strategies for travel hacking, designed to help you save money, earn points and miles, and travel the world for less.
+- **[Awesome Solo Traveler](https://github.com/awelist/awesome-solo-traveler):** A curated list of awesome resources, tools, blogs, communities, and platforms for solo travelers.
   
 ## Countries
 
 This section contains resources specific to different countries, helping you navigate travel, accommodation, and local services.
 
-- **[Awesome Argentina Travel](https://github.com/brandonhimpfen/awesome-argentina-travel)** – A curated list of travel guides, tips, and digital nomad resources for Argentina.
-- **[Awesome Australia Travel](https://github.com/brandonhimpfen/awesome-australia-travel)** – A curated list of travel resources, working holiday info, and regional guides for Australia.
-- **[Awesome Brazil Travel](https://github.com/brandonhimpfen/awesome-brazil-travel)** – A curated list of tools, guides, and cultural resources for traveling through Brazil.
-- **[Awesome Canada Travel](https://github.com/brandonhimpfen/awesome-canada-travel)** – A curated list of travel resources, safety tips, and nomad-friendly services for Canada.
-- **[Awesome Chile Travel](https://github.com/brandonhimpfen/awesome-chile-travel)** – A curated list of travel guides, visa info, and outdoor adventure resources for Chile.
-- **[Awesome China Travel](https://github.com/brandonhimpfen/awesome-china-travel)** – A curated list of tools and guides for navigating China’s culture, language, and infrastructure.
-- **[Awesome Costa Rica Travel](https://github.com/brandonhimpfen/awesome-costa-rica-travel)** – A curated list of eco-tourism guides, digital nomad tools, and travel resources for Costa Rica.
-- **[Awesome Croatia Travel](https://github.com/brandonhimpfen/awesome-croatia-travel)** – A curated list of coastal travel tips, island-hopping guides, and remote work info for Croatia.
-- **[Awesome Czech Republic Travel](https://github.com/brandonhimpfen/awesome-czech-republic-travel)** – A curated list of city guides, historical sites, and travel resources for the Czech Republic.
-- **[Awesome Denmark Travel](https://github.com/brandonhimpfen/awesome-denmark-travel)** – A curated list of travel planning tools, local culture guides, and remote work tips for Denmark.
-- **[Awesome Egypt Travel](https://github.com/brandonhimpfen/awesome-egypt-travel)** – A curated list of historical attractions, solo safety tips, and travel guides for Egypt.
-- **[Awesome Finland Travel](https://github.com/brandonhimpfen/awesome-finland-travel)** – A curated list of resources for seasonal travel, local culture, and remote-friendly infrastructure in Finland.
-- **[Awesome France Travel](https://github.com/brandonhimpfen/awesome-france-travel)** – A curated list of cultural tips, language tools, and solo travel resources for France.
-- **[Awesome Germany Travel](https://github.com/brandonhimpfen/awesome-germany-travel)** – A curated list of travel apps, regional guides, and nomad-friendly infrastructure in Germany.
-- **[Awesome Greece Travel](https://github.com/brandonhimpfen/awesome-greece-travel)** – A curated list of travel guides, island-hopping routes, and budget tips for Greece.
-- **[Awesome Hungary Travel](https://github.com/brandonhimpfen/awesome-hungary-travel)** – A curated list of solo travel tips, cultural sites, and digital nomad resources for Hungary.
-- **[Awesome Iceland Travel](https://github.com/brandonhimpfen/awesome-iceland-travel)** – A curated list of road trip guides, safety tools, and travel resources for Iceland.
-- **[Awesome India Travel](https://github.com/brandonhimpfen/awesome-india-travel)** – A curated list of region-specific tips, solo travel guides, and cultural resources for India.
-- **[Awesome Indonesia Travel](https://github.com/brandonhimpfen/awesome-indonesia-travel)** – A curated list of resources for Bali, Java, and digital nomad life in Indonesia.
-- **[Awesome Ireland Travel](https://github.com/brandonhimpfen/awesome-ireland-travel)** – A curated list of historical sites, local recommendations, and solo travel tips for Ireland.
-- **[Awesome Italy Travel](https://github.com/brandonhimpfen/awesome-italy-travel)** – A curated list of cultural landmarks, regional guides, and solo travel tools for Italy.
-- **[Awesome Japan Travel](https://github.com/brandonhimpfen/awesome-japan-travel)** – A curated list of tools, etiquette tips, and region-specific guides for Japan.
-- **[Awesome Kenya Travel](https://github.com/brandonhimpfen/awesome-kenya-travel)** – A curated list of safari resources, cultural guides, and solo travel safety for Kenya.
-- **[Awesome Malaysia Travel](https://github.com/brandonhimpfen/awesome-malaysia-travel)** – A curated list of multicultural travel resources, local tools, and city guides for Malaysia.
-- **[Awesome Mexico Travel](https://github.com/brandonhimpfen/awesome-mexico-travel)** – A curated list of solo travel guides, cultural resources, and remote work tools for Mexico.
-- **[Awesome Morocco Travel](https://github.com/brandonhimpfen/awesome-morocco-travel)** – A curated list of travel tools, city guides, and nomad-friendly resources for Morocco.
-- **[Awesome Netherlands Travel](https://github.com/brandonhimpfen/awesome-netherlands-travel)** – A curated list of cycling routes, city resources, and travel planning tools for the Netherlands.
-- **[Awesome New Zealand Travel](https://github.com/brandonhimpfen/awesome-new-zealand-travel)** – A curated list of backpacker routes, solo travel tips, and regional guides for New Zealand.
-- **[Awesome Norway Travel](https://github.com/brandonhimpfen/awesome-norway-travel)** – A curated list of fjord travel guides, transport tools, and nomad tips for Norway.
-- **[Awesome Peru Travel](https://github.com/brandonhimpfen/awesome-peru-travel)** – A curated list of cultural insights, solo travel resources, and destination guides for Peru.
-- **[Awesome Philippines Travel](https://github.com/brandonhimpfen/awesome-philippines-travel)** – A curated list of island-hopping tools, digital nomad hubs, and safety tips for the Philippines.
-- **[Awesome Poland Travel](https://github.com/brandonhimpfen/awesome-poland-travel)** – A curated list of city guides, historical landmarks, and travel tools for Poland.
-- **[Awesome Portugal Travel](https://github.com/brandonhimpfen/awesome-portugal-travel)** – A curated list of travel tools, remote work resources, and local insights for Portugal.
-- **[Awesome Romania Travel](https://github.com/brandonhimpfen/awesome-romania-travel)** – A curated list of solo travel routes, heritage sites, and nomad-friendly tools for Romania.
-- **[Awesome Serbia Travel](https://github.com/brandonhimpfen/awesome-serbia-travel)** – A curated list of Balkan travel guides, city insights, and nomad tools for Serbia.
-- **[Awesome Singapore Travel](https://github.com/brandonhimpfen/awesome-singapore-travel)** – A curated list of efficient travel tools, urban insights, and cultural tips for Singapore.
-- **[Awesome South Africa Travel](https://github.com/brandonhimpfen/awesome-south-africa-travel)** – A curated list of travel safety resources, adventure guides, and city tools for South Africa.
-- **[Awesome South Korea Travel](https://github.com/brandonhimpfen/awesome-south-korea-travel)** – A curated list of local etiquette tips, city guides, and travel tech for South Korea.
-- **[Awesome Spain Travel](https://github.com/brandonhimpfen/awesome-spain-travel)** – A curated list of regional travel guides, solo tips, and food/culture resources for Spain.
-- **[Awesome Sweden Travel](https://github.com/brandonhimpfen/awesome-sweden-travel)** – A curated list of sustainable travel tools, solo insights, and city resources for Sweden.
-- **[Awesome Switzerland Travel](https://github.com/brandonhimpfen/awesome-switzerland-travel)** – A curated list of scenic travel routes, rail tools, and nomad resources for Switzerland.
-- **[Awesome Thailand Travel](https://github.com/brandonhimpfen/awesome-thailand-travel)** – A curated list of digital nomad guides, island tips, and budget travel tools for Thailand.
-- **[Awesome Turkey Travel](https://github.com/brandonhimpfen/awesome-turkey-travel)** – A curated list of historical city guides, solo safety tips, and local travel tools for Turkey.
-- **[Awesome Ukraine Travel](https://github.com/brandonhimpfen/awesome-ukraine-travel)** – A curated list of regional travel resources, historical context, and cultural guides for Ukraine.
-- **[Awesome United Kingdom Travel](https://github.com/brandonhimpfen/awesome-united-kingdom-travel)** – A curated list of transportation tools, regional guides, and solo travel tips for the UK.
-- **[Awesome United States Travel](https://github.com/brandonhimpfen/awesome-united-states-travel)** – A curated list of national park guides, city resources, and long-term travel tools for the US.
-- **[Awesome Vietnam Travel](https://github.com/brandonhimpfen/awesome-vietnam-travel)** – A curated list of backpacker tools, digital nomad cities, and travel safety tips for Vietnam.
+- **[Awesome Argentina Travel](https://github.com/awelist/awesome-argentina-travel)** – A curated list of travel guides, tips, and digital nomad resources for Argentina.
+- **[Awesome Australia Travel](https://github.com/awelist/awesome-australia-travel)** – A curated list of travel resources, working holiday info, and regional guides for Australia.
+- **[Awesome Brazil Travel](https://github.com/awelist/awesome-brazil-travel)** – A curated list of tools, guides, and cultural resources for traveling through Brazil.
+- **[Awesome Canada Travel](https://github.com/awelist/awesome-canada-travel)** – A curated list of travel resources, safety tips, and nomad-friendly services for Canada.
+- **[Awesome Chile Travel](https://github.com/awelist/awesome-chile-travel)** – A curated list of travel guides, visa info, and outdoor adventure resources for Chile.
+- **[Awesome China Travel](https://github.com/awelist/awesome-china-travel)** – A curated list of tools and guides for navigating China’s culture, language, and infrastructure.
+- **[Awesome Costa Rica Travel](https://github.com/awelist/awesome-costa-rica-travel)** – A curated list of eco-tourism guides, digital nomad tools, and travel resources for Costa Rica.
+- **[Awesome Croatia Travel](https://github.com/awelist/awesome-croatia-travel)** – A curated list of coastal travel tips, island-hopping guides, and remote work info for Croatia.
+- **[Awesome Czech Republic Travel](https://github.com/awelist/awesome-czech-republic-travel)** – A curated list of city guides, historical sites, and travel resources for the Czech Republic.
+- **[Awesome Denmark Travel](https://github.com/awelist/awesome-denmark-travel)** – A curated list of travel planning tools, local culture guides, and remote work tips for Denmark.
+- **[Awesome Egypt Travel](https://github.com/awelist/awesome-egypt-travel)** – A curated list of historical attractions, solo safety tips, and travel guides for Egypt.
+- **[Awesome Finland Travel](https://github.com/awelist/awesome-finland-travel)** – A curated list of resources for seasonal travel, local culture, and remote-friendly infrastructure in Finland.
+- **[Awesome France Travel](https://github.com/awelist/awesome-france-travel)** – A curated list of cultural tips, language tools, and solo travel resources for France.
+- **[Awesome Germany Travel](https://github.com/awelist/awesome-germany-travel)** – A curated list of travel apps, regional guides, and nomad-friendly infrastructure in Germany.
+- **[Awesome Greece Travel](https://github.com/awelist/awesome-greece-travel)** – A curated list of travel guides, island-hopping routes, and budget tips for Greece.
+- **[Awesome Hungary Travel](https://github.com/awelist/awesome-hungary-travel)** – A curated list of solo travel tips, cultural sites, and digital nomad resources for Hungary.
+- **[Awesome Iceland Travel](https://github.com/awelist/awesome-iceland-travel)** – A curated list of road trip guides, safety tools, and travel resources for Iceland.
+- **[Awesome India Travel](https://github.com/awelist/awesome-india-travel)** – A curated list of region-specific tips, solo travel guides, and cultural resources for India.
+- **[Awesome Indonesia Travel](https://github.com/awelist/awesome-indonesia-travel)** – A curated list of resources for Bali, Java, and digital nomad life in Indonesia.
+- **[Awesome Ireland Travel](https://github.com/awelist/awesome-ireland-travel)** – A curated list of historical sites, local recommendations, and solo travel tips for Ireland.
+- **[Awesome Italy Travel](https://github.com/awelist/awesome-italy-travel)** – A curated list of cultural landmarks, regional guides, and solo travel tools for Italy.
+- **[Awesome Japan Travel](https://github.com/awelist/awesome-japan-travel)** – A curated list of tools, etiquette tips, and region-specific guides for Japan.
+- **[Awesome Kenya Travel](https://github.com/awelist/awesome-kenya-travel)** – A curated list of safari resources, cultural guides, and solo travel safety for Kenya.
+- **[Awesome Malaysia Travel](https://github.com/awelist/awesome-malaysia-travel)** – A curated list of multicultural travel resources, local tools, and city guides for Malaysia.
+- **[Awesome Mexico Travel](https://github.com/awelist/awesome-mexico-travel)** – A curated list of solo travel guides, cultural resources, and remote work tools for Mexico.
+- **[Awesome Morocco Travel](https://github.com/awelist/awesome-morocco-travel)** – A curated list of travel tools, city guides, and nomad-friendly resources for Morocco.
+- **[Awesome Netherlands Travel](https://github.com/awelist/awesome-netherlands-travel)** – A curated list of cycling routes, city resources, and travel planning tools for the Netherlands.
+- **[Awesome New Zealand Travel](https://github.com/awelist/awesome-new-zealand-travel)** – A curated list of backpacker routes, solo travel tips, and regional guides for New Zealand.
+- **[Awesome Norway Travel](https://github.com/awelist/awesome-norway-travel)** – A curated list of fjord travel guides, transport tools, and nomad tips for Norway.
+- **[Awesome Peru Travel](https://github.com/awelist/awesome-peru-travel)** – A curated list of cultural insights, solo travel resources, and destination guides for Peru.
+- **[Awesome Philippines Travel](https://github.com/awelist/awesome-philippines-travel)** – A curated list of island-hopping tools, digital nomad hubs, and safety tips for the Philippines.
+- **[Awesome Poland Travel](https://github.com/awelist/awesome-poland-travel)** – A curated list of city guides, historical landmarks, and travel tools for Poland.
+- **[Awesome Portugal Travel](https://github.com/awelist/awesome-portugal-travel)** – A curated list of travel tools, remote work resources, and local insights for Portugal.
+- **[Awesome Romania Travel](https://github.com/awelist/awesome-romania-travel)** – A curated list of solo travel routes, heritage sites, and nomad-friendly tools for Romania.
+- **[Awesome Serbia Travel](https://github.com/awelist/awesome-serbia-travel)** – A curated list of Balkan travel guides, city insights, and nomad tools for Serbia.
+- **[Awesome Singapore Travel](https://github.com/awelist/awesome-singapore-travel)** – A curated list of efficient travel tools, urban insights, and cultural tips for Singapore.
+- **[Awesome South Africa Travel](https://github.com/awelist/awesome-south-africa-travel)** – A curated list of travel safety resources, adventure guides, and city tools for South Africa.
+- **[Awesome South Korea Travel](https://github.com/awelist/awesome-south-korea-travel)** – A curated list of local etiquette tips, city guides, and travel tech for South Korea.
+- **[Awesome Spain Travel](https://github.com/awelist/awesome-spain-travel)** – A curated list of regional travel guides, solo tips, and food/culture resources for Spain.
+- **[Awesome Sweden Travel](https://github.com/awelist/awesome-sweden-travel)** – A curated list of sustainable travel tools, solo insights, and city resources for Sweden.
+- **[Awesome Switzerland Travel](https://github.com/awelist/awesome-switzerland-travel)** – A curated list of scenic travel routes, rail tools, and nomad resources for Switzerland.
+- **[Awesome Thailand Travel](https://github.com/awelist/awesome-thailand-travel)** – A curated list of digital nomad guides, island tips, and budget travel tools for Thailand.
+- **[Awesome Turkey Travel](https://github.com/awelist/awesome-turkey-travel)** – A curated list of historical city guides, solo safety tips, and local travel tools for Turkey.
+- **[Awesome Ukraine Travel](https://github.com/awelist/awesome-ukraine-travel)** – A curated list of regional travel resources, historical context, and cultural guides for Ukraine.
+- **[Awesome United Kingdom Travel](https://github.com/awelist/awesome-united-kingdom-travel)** – A curated list of transportation tools, regional guides, and solo travel tips for the UK.
+- **[Awesome United States Travel](https://github.com/awelist/awesome-united-states-travel)** – A curated list of national park guides, city resources, and long-term travel tools for the US.
+- **[Awesome Vietnam Travel](https://github.com/awelist/awesome-vietnam-travel)** – A curated list of backpacker tools, digital nomad cities, and travel safety tips for Vietnam.
 
 ## Popular Cities
 
@@ -207,3 +200,12 @@ Helpful immigration guides for safe and popular travel destinations. Includes vi
 
 Here are various tools, apps, and websites to make your travels easier.
 
+## Contribute
+
+Contributions are welcome. Please ensure your submission fully follows the requirements outlined in [`CONTRIBUTING.md`](CONTRIBUTING.md), including formatting, scope alignment, and category placement.
+
+Pull requests that do not adhere to the contribution guidelines may be closed.
+
+## License
+
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
