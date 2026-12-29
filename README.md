@@ -1,25 +1,24 @@
-# Awesome Travel [![Awesome Travel](https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg)](https://github.com/awelist/awesome-travel)
+# Awesome Travel
 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Travel](https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg)](https://github.com/awelist/awesome-travel) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+
+## Table of Contents
+
+- [Travel Meta Lists](#travel-meta-lists)
+- [Countries](#countries)
+- [Popular Cities](#popular-cities)
+- [Notable Attractions](#notable-attractions)
+- [Learn Languages](#learn-languages)
+- [Immigration Resources](#immigration-resources)
+- [Miscellaneous Resources](#miscellaneous-resources)
+- [Contribute](#contribute)
+- [License](#license)
 
 Curated awesome lists for travelers, digital nomads, and global explorers – covering destinations, languages, immigration, tools, and more.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
-
-## Contents
-
-- [Travel Meta Lists](#-travel-meta-lists)
-- [Countries](#-countries)
-- [Popular Cities](#-popular-cities)
-- [Notable Attractions](#-notable-attractions)
-- [Learn Languages](#-learn-languages)
-- [Immigration Resources](#-immigration-resources)
-- [Miscellaneous Resources](#-miscellaneous-resources)
 
 ## Travel Meta Lists
 
@@ -28,7 +27,7 @@ These meta-level lists cover broad travel themes and lifestyles like digital nom
 - **[Awesome Digital Nomads](https://github.com/awelist/awesome-digital-nomads):** A curated list of awesome resources, tools, communities, and tips for digital nomads who want to embrace a location-independent lifestyle.
 - **[Awesome Travel Hacking](https://github.com/awelist/awesome-travel-hacking):** A curated list of awesome resources, tools, and strategies for travel hacking, designed to help you save money, earn points and miles, and travel the world for less.
 - **[Awesome Solo Traveler](https://github.com/awelist/awesome-solo-traveler):** A curated list of awesome resources, tools, blogs, communities, and platforms for solo travelers.
-  
+
 ## Countries
 
 This section contains resources specific to different countries, helping you navigate travel, accommodation, and local services.
@@ -195,7 +194,7 @@ Helpful immigration guides for safe and popular travel destinations. Includes vi
 - **[Awesome United Kingdom Immigration]()** – A curated list of UK immigration pathways, startup visas, and relocation resources.
 - **[Awesome United States Immigration]()** – A curated list of work visas, green card options, and relocation tools for the U.S.
 - **[Awesome Uruguay Immigration]()** – A curated list of residency guides, long-stay options, and relocation resources for Uruguay.
-  
+
 ## Miscellaneous Resources
 
 Here are various tools, apps, and websites to make your travels easier.
